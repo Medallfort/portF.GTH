@@ -1,0 +1,145 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Portfolio</title>
+    <style>
+        body {
+            margin: 0;
+            font-family: Arial, sans-serif;
+            background-color: #f4f4f9;
+            color: red;
+        }
+
+        header {
+            background-color:red;
+            color: #fff;
+            padding: 20px 0;
+            text-align: center;
+        }
+
+        header h1 {
+            margin: 0;
+            font-size: 2.5em;
+        }
+
+        nav {
+            margin: 20px 0;
+        }
+
+        nav a {
+            color: #fff;
+            text-decoration: none;
+            margin: 0 15px;
+            font-size: 1.2em;
+        }
+
+        nav a:hover {
+            text-decoration: underline;
+        }
+
+        .container {
+            width: 80%;
+            margin: 0 auto;
+        }
+
+        section {
+            margin: 50px 0;
+        }
+
+        h2 {
+            text-align: center;
+            font-size: 2em;
+            margin-bottom: 20px;
+        }
+
+        .projects {
+            display: flex;
+            flex-wrap: wrap;
+            justify-content: space-around;
+        }
+
+        .project {
+            background-color: #fff;
+            border: 1px solid #ddd;
+            border-radius: 5px;
+            width: 30%;
+            margin: 10px;
+            padding: 15px;
+            box-shadow: 0 2px 5px rgba(0, 0, 0, 0.1);
+            text-align: center;
+        }
+
+        .project img {
+            max-width: 100%;
+            border-radius: 5px;
+        }
+
+        .project h3 {
+            margin: 15px 0 10px;
+            font-size: 1.5em;
+        }
+
+        footer {
+            background-color: red;
+            color: #fff;
+            text-align: center;
+            padding: 20px 0;
+            margin-top: 50px;
+        }
+
+        footer p {
+            margin: 0;
+        }
+    </style>
+</head>
+<body>
+    <header>
+        <h1>Mon Portfolio</h1>
+        <nav>
+            <a href="#about">À propos</a>
+            <a href="#projects">Projets</a>
+            <a href="#contact">Contact</a>
+        </nav>
+    </header>
+
+    <div class="container">
+        <section id="about">
+            <h2>À propos de moi</h2>
+            <p>Bonjour ! Je suis un développeur web passionné, créant des sites web beaux et fonctionnels. Bienvenue sur mon portfolio !</p>
+        </section>
+
+        <section id="projects">
+            <h2>Projets</h2>
+            <div class="projects">
+                <div class="project">
+                    <a href="HOMEPAGE.html">
+                    <img src="fenrir.png.webp" ></a>
+                    <h3>Projet 1</h3>
+                    <p>FENRIR</p>
+                </div>
+                <div class="project">
+                    <a href="Table1.html">
+                    <img src="c:\Users\medam\OneDrive\Desktop\OneDrive\Documents\PRATICK\screen&.png" ></a>
+                    <h3>Projet 2</h3>
+                    <p>TABLE</p>
+                </div>
+                <div class="project">
+                    <a href="rosita.html" target="_blank">
+                    <img src="brownie.jpg"></a>
+                    <h3>rossette</h3>
+                    <p>rossette</p>
+                </div>
+            </div>
+        </section>
+
+        <section id="contact">
+            <h2>Contact</h2>
+            <p>Si vous souhaitez de me cantacter sur:</p>
+            <p>Email : <a href="mailto:medaminelotfi2003@gmail.com">medaminelotfi2003@gmail.com</a></p>
+        </section>
+
+   
+</body>
+</html>
